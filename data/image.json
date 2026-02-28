@@ -1,7 +1,19 @@
 {
     "images" : [
         [
-         1,"path"   
+            1,"/home/kim/Pictures/Screenshots/Screenshot_20260219_004534.png"   
+        ],
+        [
+            2,"/home/kim/Documents/workspace/TRPG/YesOh_TRPG_plan.png"   
+        ],
+        [
+            3,"/home/kim/Documents/workspace/TRPG/TRPG_layer.png"
+        ],
+        [ 
+            4,"path"
+        ],
+        [
+            5,"path"
         ]
     ]
 }

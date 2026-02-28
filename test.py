@@ -1,2 +1,3 @@
-import random
-print(random.randint(1, 100))
+import platform
+
+print(platform.system())
