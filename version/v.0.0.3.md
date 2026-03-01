@@ -1,7 +1,7 @@
 ### v.0.0.3 path note
 
 #### new 
-- add chractor image on game -
+- add chractor image on game *
 - random dice turn animation on main -
 - msg on screen *
 - make sceen system *
@@ -24,7 +24,7 @@
 |주사위 시스템 | 4| 100%
 |주사위 에니메이션 | 4| 0%
 |외부 데이터 불러오기 | 2| 100%
-|케릭터 띄우고 조종 | 4| 0%
+|케릭터 띄우고 조종 | 4| 100%
 |hp 스테이터스 컨트롤 | 2| 100%
 |이스터에그 | ?| 0%
 |
