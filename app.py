@@ -2,12 +2,9 @@ import pygame
 import random
 import customtkinter as ctk
 from threading import Thread
-import platform
 from time import sleep, time
 import os
 import json 
-
-
 
 class TRPG :
     def __init__(self):
@@ -30,7 +27,7 @@ class TRPG :
         self.HP_LOW   = (160, 90,  90)
         # option
         self.DEVMODE = False
-        self.GAMEMODE = True
+        self.GAMEMODE = False
         self.start_delay = 1
 
         # whith mode
@@ -89,7 +86,7 @@ class TRPG :
         self.draw = False
         self.draw_id = 1
         self.State = "start"
-        self.image0 = None
+        self.image0 = pygame.transform.scale(pygame.image.load(self.image_list[0][1]), (1000, 580))
 
         self.fade_surface = pygame.Surface((1000, 580))
         self.fade_surface.fill(self.BG_DARK)
@@ -113,8 +110,8 @@ class TRPG :
         # npc setting
         self.npc1_visible = False
         self.npc2_visible = False
-        self.npc1 = Chr(path=os.path.join(self.BASE_PATH, "assets/chr/npc1.png"),x = 500,y = 500,key=6,npc=True,npc_visible=self.npc1_visible,size=(200,160))
-        self.npc2 = Chr(path=os.path.join(self.BASE_PATH, "assets/chr/npc2.png"),x = 650,y = 500,key=7,npc=True,npc_visible=self.npc2_visible,size=(200,160))
+        self.npc1 = Chr(path=os.path.join(self.BASE_PATH, "assets/chr/npc1.png"),x = 500,y = 500,key=6,npc=True,npc_visible=self.npc1_visible)
+        self.npc2 = Chr(path=os.path.join(self.BASE_PATH, "assets/chr/npc2.png"),x = 650,y = 500,key=7,npc=True,npc_visible=self.npc2_visible)
 
         # find path
         for i in range(len(self.image_list)) :
