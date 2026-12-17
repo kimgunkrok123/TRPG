@@ -42,10 +42,6 @@ class Game :
         self.GameRun = True
         self.fps = 60
 
-        #Set Font
-        self.font_Nanum = pygame.Font(self.extra_path("assets/ttf/NanumBarunGothic-YetHangul.ttf"),20)
-        self.font_Orbit = pygame.Font(self.extra_path("assets/ttf/Orbit-Regular.ttf"),20)
-
         #Debug ingame text 
         #self.debug_txt = self.font_Nanum.render("txt",True,color="black")
 
